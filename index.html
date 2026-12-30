@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分帳小幫手</title>
+<meta name="claude:search" content="旅行分帳的操作原型。可記帳、多人合付、外幣換算、均分或指定金額或按份數分攤，並列出誰要付給誰。資料只存在自己的瀏覽器。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="top">
+      <select id="bookSel" aria-label="切換帳本"></select>
+      <button type="button" class="ghost" data-act="newbook">新帳本</button>
+    </div>
+    <p class="note" id="mode" hidden>單機模式：資料只存在這支裝置。</p>
+    <div id="hero"></div>
+  </header>
+  <nav id="tabs" aria-label="分頁"></nav>
+  <p id="toast" role="status" hidden></p>
+  <div id="view"></div>
+</main>
+<script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore-compat.js"></script>
+<script src="config.js"></script>
+<script src="money.js"></script>
+<script src="cloud.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('mode').hidden = !!window.Cloud;</script>
+</body>
+</html>
