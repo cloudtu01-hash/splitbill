@@ -20,7 +20,10 @@ button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);
 #view,form{display:flex;flex-direction:column;gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+/* iOS Safari 的日期欄位有自己的最小寬度，要關掉原生外觀才會乖乖待在格子裡 */
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;max-width:100%;min-width:0;height:46px;text-align:left}
+input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted);min-width:0}
 .who{display:grid;grid-template-columns:auto minmax(0,1fr) 110px;gap:10px;align-items:center}
 .who .x{grid-column:2/4;display:flex;align-items:center;gap:10px}
