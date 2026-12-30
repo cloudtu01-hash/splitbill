@@ -1,3 +1,9 @@
-/* 把 Firebase 主控台給你的 firebaseConfig 貼在這裡。維持 null 就是單機模式。
-   這組設定本來就會公開在網頁裡，不是密碼；保護資料靠的是 firestore.rules。 */
-window.FIREBASE_CONFIG = null;
+/* 這組設定本來就會公開在網頁裡，不是密碼；保護資料靠的是 firestore.rules。 */
+window.FIREBASE_CONFIG = {
+  apiKey: "AIzaSyAZw3ARh-PhB7PyCBe7qwsWJmPp3fXGG0g",
+  authDomain: "splitbill-a915c.firebaseapp.com",
+  projectId: "splitbill-a915c",
+  storageBucket: "splitbill-a915c.firebasestorage.app",
+  messagingSenderId: "583970600989",
+  appId: "1:583970600989:web:61b5559f404a6aa5642ef4"
+};
